@@ -1,6 +1,6 @@
 cask "arkeys" do
-  version "0.1.3"
-  sha256 "398df93d6114a7bbf06670660f2393916688fb9bdd5419b59628aa7670292420"
+  version "0.2.0"
+  sha256 "778dfab1d48179e96e6792dfbbde3384314a5137d5e2a59050359777d27e87d8"
 
   url "https://github.com/palmcivet/Arkeys/releases/download/v#{version}/Arkeys-#{version}.zip"
   name "Arkeys"
